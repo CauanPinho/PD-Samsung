@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1756298859 source:c:\users\user\downloads\p&d samsung\teorias\main.c
+	<stdio.h>
+
+1756300261 source:c:\users\user\downloads\p&d samsung\teorias\exercicio desafio.c
+	<stdio.h>
+	<locale.h>
+
+1756301733 source:c:\users\user\downloads\p&d samsung\teorias\repetição.c
+	<stdio.h>
+	<locale.h>
+
+1756305210 source:c:\users\user\downloads\p&d samsung\teorias\for.c
+	<stdio.h>
+
